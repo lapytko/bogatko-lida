@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "faqs",
+  "info": {
+    "singularName": "faq",
+    "pluralName": "faqs",
+    "displayName": "FAQ",
+    "description": "Frequently asked questions"
+  },
+  "options": {
+    "draftAndPublish": true,
+    "sort": {
+      "sortOrder": "asc"
+    }
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "question": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 250,
+      "description": "FAQ question"
+    },
+    "answer": {
+      "type": "richtext",
+      "required": true,
+      "description": "FAQ answer"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "required": true,
+      "default": 0,
+      "min": 0,
+      "description": "Manual ordering"
+    },
+    "isActive": {
+      "type": "boolean",
+      "required": true,
+      "default": true,
+      "description": "Visibility toggle"
+    }
+  }
+}

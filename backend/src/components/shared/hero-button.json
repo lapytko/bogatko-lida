@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_shared_hero_buttons",
+  "info": {
+    "displayName": "Hero Button",
+    "description": "CTA button for hero section",
+    "icon": "mouse-pointer"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "maxLength": 40,
+      "description": "Button text"
+    },
+    "url": {
+      "type": "string",
+      "required": true,
+      "description": "Destination URL"
+    },
+    "variant": {
+      "type": "enumeration",
+      "required": true,
+      "enum": ["primary", "secondary"],
+      "default": "primary",
+      "description": "Visual style"
+    },
+    "openInNewTab": {
+      "type": "boolean",
+      "required": true,
+      "default": false,
+      "description": "Open link in new tab (target='_blank')"
+    }
+  }
+}

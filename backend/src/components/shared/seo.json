@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_shared_seos",
+  "info": {
+    "displayName": "SEO",
+    "description": "SEO meta tags for pages",
+    "icon": "search"
+  },
+  "options": {},
+  "attributes": {
+    "metaTitle": {
+      "type": "string",
+      "required": true,
+      "maxLength": 60,
+      "description": "Page title for search results (max 60 chars)"
+    },
+    "metaDescription": {
+      "type": "string",
+      "required": true,
+      "maxLength": 160,
+      "description": "Meta description for search results (max 160 chars)"
+    },
+    "ogImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "description": "Open Graph image (1200×630 recommended)"
+    },
+    "canonicalUrl": {
+      "type": "string",
+      "required": false,
+      "description": "Canonical URL for duplicate content"
+    },
+    "noIndex": {
+      "type": "boolean",
+      "required": true,
+      "default": false,
+      "description": "Prevent search indexing"
+    }
+  }
+}

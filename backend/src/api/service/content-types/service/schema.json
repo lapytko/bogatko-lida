@@ -1,0 +1,74 @@
+{
+  "kind": "collectionType",
+  "collectionName": "services",
+  "info": {
+    "singularName": "service",
+    "pluralName": "services",
+    "displayName": "Service",
+    "description": "Beauty services offered"
+  },
+  "options": {
+    "draftAndPublish": true,
+    "sort": {
+      "sortOrder": "asc",
+      "name": "asc"
+    }
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "minLength": 2,
+      "maxLength": 80,
+      "description": "Service name"
+    },
+    "slug": {
+      "type": "uid",
+      "required": true,
+      "targetField": "name",
+      "description": "Auto-generated from name, unique"
+    },
+    "description": {
+      "type": "richtext",
+      "required": false,
+      "description": "Full description"
+    },
+    "price": {
+      "type": "decimal",
+      "required": false,
+      "min": 0,
+      "description": "Base price"
+    },
+    "priceLabel": {
+      "type": "string",
+      "required": false,
+      "maxLength": 40,
+      "description": "Display price label (e.g., 'от 1500 ₽')"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"],
+      "description": "Service image"
+    },
+    "isActive": {
+      "type": "boolean",
+      "required": true,
+      "default": true,
+      "description": "Visibility toggle"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "required": true,
+      "default": 0,
+      "min": 0,
+      "description": "Manual ordering"
+    }
+  }
+}

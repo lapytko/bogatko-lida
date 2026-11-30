@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_shared_features",
+  "info": {
+    "displayName": "Feature",
+    "description": "Benefit/feature card for homepage",
+    "icon": "star"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "maxLength": 60,
+      "description": "Benefit title"
+    },
+    "description": {
+      "type": "string",
+      "required": false,
+      "maxLength": 300,
+      "description": "Benefit description"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "description": "Icon image (SVG/PNG) or use icon name in text"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "required": true,
+      "default": 0,
+      "min": 0,
+      "description": "Display order"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "collectionName": "components_shared_section_titles",
+  "info": {
+    "displayName": "Section Titles",
+    "description": "All section headings for homepage",
+    "icon": "heading"
+  },
+  "options": {},
+  "attributes": {
+    "servicesTitle": {
+      "type": "string",
+      "required": true,
+      "maxLength": 60,
+      "default": "Услуги",
+      "description": "Services section heading"
+    },
+    "portfolioTitle": {
+      "type": "string",
+      "required": true,
+      "maxLength": 60,
+      "default": "Работы",
+      "description": "Portfolio section heading"
+    },
+    "galleryTitle": {
+      "type": "string",
+      "required": true,
+      "maxLength": 60,
+      "default": "Галерея",
+      "description": "Gallery section heading"
+    },
+    "reviewsTitle": {
+      "type": "string",
+      "required": true,
+      "maxLength": 60,
+      "default": "Отзывы",
+      "description": "Reviews section heading"
+    },
+    "trainingTitle": {
+      "type": "string",
+      "required": true,
+      "maxLength": 60,
+      "default": "Обучение",
+      "description": "Training section heading"
+    },
+    "faqTitle": {
+      "type": "string",
+      "required": true,
+      "maxLength": 60,
+      "default": "FAQ",
+      "description": "FAQ section heading"
+    }
+  }
+}

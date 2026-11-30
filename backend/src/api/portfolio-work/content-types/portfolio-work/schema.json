@@ -1,0 +1,69 @@
+{
+  "kind": "collectionType",
+  "collectionName": "portfolio_works",
+  "info": {
+    "singularName": "portfolio-work",
+    "pluralName": "portfolio-works",
+    "displayName": "Portfolio Work",
+    "description": "Before/after portfolio works"
+  },
+  "options": {
+    "draftAndPublish": true,
+    "sort": {
+      "sortOrder": "asc"
+    }
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 100,
+      "description": "Work title"
+    },
+    "category": {
+      "type": "string",
+      "required": true,
+      "maxLength": 40,
+      "description": "Category (e.g., Наращивание, Маникюр, Дизайн, Педикюр)"
+    },
+    "beforeImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"],
+      "description": "Before photo"
+    },
+    "afterImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"],
+      "description": "After photo"
+    },
+    "description": {
+      "type": "string",
+      "required": false,
+      "maxLength": 500,
+      "description": "Optional details"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "required": true,
+      "default": 0,
+      "min": 0,
+      "description": "Manual ordering"
+    },
+    "isActive": {
+      "type": "boolean",
+      "required": true,
+      "default": true,
+      "description": "Visibility toggle"
+    }
+  }
+}

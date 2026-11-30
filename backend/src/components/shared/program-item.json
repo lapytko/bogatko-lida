@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_program_items",
+  "info": {
+    "displayName": "Program Item",
+    "description": "Single curriculum item for training course",
+    "icon": "list"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true,
+      "maxLength": 200,
+      "description": "Curriculum item text"
+    }
+  }
+}

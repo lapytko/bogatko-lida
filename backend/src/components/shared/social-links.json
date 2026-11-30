@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_shared_social_links",
+  "info": {
+    "displayName": "Social Links",
+    "description": "Social media URLs",
+    "icon": "share"
+  },
+  "options": {},
+  "attributes": {
+    "telegramUrl": {
+      "type": "string",
+      "required": false,
+      "description": "Telegram channel/profile URL"
+    },
+    "instagramUrl": {
+      "type": "string",
+      "required": false,
+      "description": "Instagram profile URL"
+    },
+    "whatsappUrl": {
+      "type": "string",
+      "required": false,
+      "description": "WhatsApp chat link (format: https://wa.me/7XXXXXXXXXX)"
+    },
+    "viberUrl": {
+      "type": "string",
+      "required": false,
+      "description": "Viber chat link"
+    }
+  }
+}

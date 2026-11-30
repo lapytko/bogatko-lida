@@ -1,0 +1,60 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_settings",
+  "info": {
+    "singularName": "site-setting",
+    "pluralName": "site-settings",
+    "displayName": "Site Settings",
+    "description": "Global site configuration"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "studioName": {
+      "type": "string",
+      "required": true,
+      "maxLength": 100,
+      "description": "Studio/brand name"
+    },
+    "contact": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.contact",
+      "required": true,
+      "description": "Contact information"
+    },
+    "socialLinks": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.social-links",
+      "required": false,
+      "description": "Social media URLs"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"],
+      "description": "Site logo"
+    },
+    "copyrightText": {
+      "type": "string",
+      "required": false,
+      "maxLength": 200,
+      "description": "Footer copyright text"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo",
+      "required": false,
+      "description": "Global SEO defaults"
+    }
+  }
+}

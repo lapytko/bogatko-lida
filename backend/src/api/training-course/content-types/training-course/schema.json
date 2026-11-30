@@ -1,0 +1,80 @@
+{
+  "kind": "collectionType",
+  "collectionName": "training_courses",
+  "info": {
+    "singularName": "training-course",
+    "pluralName": "training-courses",
+    "displayName": "Training Course",
+    "description": "Training courses for aspiring masters"
+  },
+  "options": {
+    "draftAndPublish": true,
+    "sort": {
+      "sortOrder": "asc"
+    }
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 100,
+      "description": "Course title"
+    },
+    "subtitle": {
+      "type": "string",
+      "required": false,
+      "maxLength": 150,
+      "description": "Short tagline"
+    },
+    "description": {
+      "type": "richtext",
+      "required": false,
+      "description": "Full description"
+    },
+    "program": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.program-item",
+      "required": false,
+      "description": "Curriculum items"
+    },
+    "duration": {
+      "type": "string",
+      "required": false,
+      "maxLength": 50,
+      "description": "Course duration (e.g., '2 дня')"
+    },
+    "price": {
+      "type": "decimal",
+      "required": false,
+      "min": 0,
+      "description": "Course price"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "description": "Course image"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "required": true,
+      "default": 0,
+      "min": 0,
+      "description": "Manual ordering"
+    },
+    "isActive": {
+      "type": "boolean",
+      "required": true,
+      "default": true,
+      "description": "Visibility toggle"
+    }
+  }
+}

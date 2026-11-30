@@ -1,0 +1,45 @@
+{
+  "name": "bogatko-lida-backend",
+  "version": "1.0.0",
+  "description": "Strapi 5 CMS backend for Bogatko Lida beauty studio",
+  "private": true,
+  "license": "MIT",
+  "author": "Ekaterina Bogatko Studio",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi",
+    "db:migrate": "strapi db:migrate",
+    "db:seed": "strapi db:seed",
+    "db:backup": "node scripts/backup-db.js",
+    "db:restore": "node scripts/restore-db.js",
+    "lint": "eslint src --ext .js,.ts",
+    "format": "prettier --write src/**/*.{js,ts,json}"
+  },
+  "dependencies": {
+    "@strapi/strapi": "^5.0.0",
+    "@strapi/plugin-cloud": "^5.0.0",
+    "@strapi/plugin-users-permissions": "^5.0.0",
+    "@strapi/plugin-upload": "^5.0.0",
+    "@strapi/plugin-i18n": "^5.0.0",
+    "@strapi/provider-upload-local": "^5.0.0",
+    "pg": "^8.11.3",
+    "mysql2": "^3.9.0",
+    "better-sqlite3": "^9.4.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "eslint": "^8.56.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.17.0 <=20.x.x",
+    "npm": ">=9.0.0"
+  },
+  "strapi": {
+    "uuid": "bogatko-lida-cms"
+  }
+}

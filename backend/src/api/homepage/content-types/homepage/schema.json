@@ -1,0 +1,98 @@
+{
+  "kind": "singleType",
+  "collectionName": "homepage",
+  "info": {
+    "singularName": "homepage",
+    "pluralName": "homepages",
+    "displayName": "Homepage",
+    "description": "Main homepage content"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "heroTitle": {
+      "type": "string",
+      "required": true,
+      "maxLength": 100,
+      "description": "Main headline"
+    },
+    "heroDescription": {
+      "type": "string",
+      "required": false,
+      "maxLength": 500,
+      "description": "Sub-headline"
+    },
+    "heroImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"],
+      "description": "Hero background/banner image"
+    },
+    "heroButtons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.hero-button",
+      "required": false,
+      "description": "CTA buttons (max 3 recommended)"
+    },
+    "rating": {
+      "type": "decimal",
+      "required": false,
+      "min": 0,
+      "max": 5,
+      "description": "Displayed rating (e.g., 4.7)"
+    },
+    "masterName": {
+      "type": "string",
+      "required": false,
+      "maxLength": 80,
+      "description": "Master/stylist name"
+    },
+    "masterDescription": {
+      "type": "richtext",
+      "required": false,
+      "description": "Master bio"
+    },
+    "masterImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "description": "Master photo"
+    },
+    "masterQuote": {
+      "type": "string",
+      "required": false,
+      "maxLength": 500,
+      "description": "Quote/testimonial"
+    },
+    "benefits": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.feature",
+      "required": false,
+      "description": "Benefit cards"
+    },
+    "sectionTitles": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.section-titles",
+      "required": true,
+      "description": "Section headings for all sections"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo",
+      "required": false,
+      "description": "SEO meta tags"
+    }
+  }
+}

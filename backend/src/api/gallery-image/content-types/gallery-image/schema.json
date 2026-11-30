@@ -1,0 +1,55 @@
+{
+  "kind": "collectionType",
+  "collectionName": "gallery_images",
+  "info": {
+    "singularName": "gallery-image",
+    "pluralName": "gallery-images",
+    "displayName": "Gallery Image",
+    "description": "Gallery photos"
+  },
+  "options": {
+    "draftAndPublish": true,
+    "sort": {
+      "sortOrder": "asc"
+    }
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"],
+      "description": "Gallery photo"
+    },
+    "alt": {
+      "type": "string",
+      "required": true,
+      "maxLength": 125,
+      "description": "Accessibility alt text"
+    },
+    "caption": {
+      "type": "string",
+      "required": false,
+      "maxLength": 200,
+      "description": "Optional caption"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "required": true,
+      "default": 0,
+      "min": 0,
+      "description": "Manual ordering"
+    },
+    "isActive": {
+      "type": "boolean",
+      "required": true,
+      "default": true,
+      "description": "Visibility toggle"
+    }
+  }
+}

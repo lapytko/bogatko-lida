@@ -1,0 +1,70 @@
+{
+  "kind": "collectionType",
+  "collectionName": "reviews",
+  "info": {
+    "singularName": "review",
+    "pluralName": "reviews",
+    "displayName": "Review",
+    "description": "Client reviews"
+  },
+  "options": {
+    "draftAndPublish": true,
+    "sort": {
+      "sortOrder": "asc",
+      "reviewDate": "desc"
+    }
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "author": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 100,
+      "description": "Reviewer name"
+    },
+    "reviewText": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 1000,
+      "description": "Review content"
+    },
+    "rating": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5,
+      "description": "Star rating (1-5)"
+    },
+    "reviewDate": {
+      "type": "date",
+      "required": true,
+      "description": "Publication date"
+    },
+    "source": {
+      "type": "enumeration",
+      "required": true,
+      "enum": ["2gis", "yandex", "instagram", "telegram", "other"],
+      "default": "other",
+      "description": "Source platform"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "required": true,
+      "default": 0,
+      "min": 0,
+      "description": "Manual ordering"
+    },
+    "isActive": {
+      "type": "boolean",
+      "required": true,
+      "default": true,
+      "description": "Visibility toggle"
+    }
+  }
+}
