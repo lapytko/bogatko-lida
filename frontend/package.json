@@ -1,0 +1,22 @@
+{
+  "name": "bogatko-lida-frontend",
+  "version": "1.0.0",
+  "description": "Frontend для студии перманентного макияжа Екатерины Богатко, подготовлен к интеграции с CMS",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve frontend -l 3000",
+    "build": "echo 'No build step required - static files ready for deployment'",
+    "preview": "npx serve frontend -l 3000"
+  },
+  "keywords": [
+    "permanent-makeup",
+    "studio",
+    "frontend",
+    "cms-ready"
+  ],
+  "author": "Ekaterina Bogatko Studio",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}

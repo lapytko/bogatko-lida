@@ -1,0 +1,6 @@
+# Dependencies
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+*.log
