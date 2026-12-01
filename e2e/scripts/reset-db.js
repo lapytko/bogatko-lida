@@ -3,6 +3,12 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
+// LEGACY DB SCRIPT — DELETE FROM all content tables. Guard: refuse unless ALLOW_LEGACY_DB_SCRIPTS=1.
+if (process.env.ALLOW_LEGACY_DB_SCRIPTS !== '1') {
+  console.error('Скрипт пишет в БД в обход Strapi Document Service и может удалить контент. См. backend/scripts/LEGACY_README.md');
+  process.exit(1);
+}
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 

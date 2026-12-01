@@ -1,0 +1,233 @@
+{
+  "name": "homepage",
+  "url": "http://127.0.0.1:1399/api/homepage?populate=*",
+  "status": 200,
+  "body": {
+    "data": {
+      "id": 9,
+      "documentId": "nzzptbxokn1bc0p3wktyw0eh",
+      "heroTitle": "Брови, губы и стрелки, которые не нужно рисовать по утрам",
+      "heroDescription": "Екатерина, мастер-инструктор. Делает перманент любой зоны и спасает чужие неудачные работы: синие и серые брови, старые стрелки. Консультация и эскиз бесплатно.",
+      "rating": 4.7,
+      "masterName": "Екатерина",
+      "masterDescription": "Учит перманенту других мастеров и сама работает со всеми зонами, а сложные случаи, где после другого мастера остались синие брови или поплывшая стрелка, считает своей коронной темой. Перед процедурой рисует эскиз и подробно объясняет, как ухаживать за перманентом.",
+      "masterQuote": "«Катерина прислушивается к каждому желанию клиента, подскажет и подберёт лучший вариант»",
+      "createdAt": "2026-12-01T03:28:22.218Z",
+      "updatedAt": "2026-12-01T03:40:27.605Z",
+      "publishedAt": "2026-12-01T03:40:27.618Z",
+      "heroImage": {
+        "id": 2,
+        "documentId": "coeg5x021joavxbh5pfduxsd",
+        "name": "geroj.webp",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 900,
+        "height": 1200,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_geroj.webp",
+            "hash": "thumbnail_geroj_d6c2aefed7",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 117,
+            "height": 156,
+            "size": 2.62,
+            "sizeInBytes": 2624,
+            "url": "/uploads/thumbnail_geroj_d6c2aefed7.webp"
+          },
+          "small": {
+            "name": "small_geroj.webp",
+            "hash": "small_geroj_d6c2aefed7",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 360,
+            "height": 480,
+            "size": 9.49,
+            "sizeInBytes": 9488,
+            "url": "/uploads/small_geroj_d6c2aefed7.webp"
+          },
+          "medium": {
+            "name": "medium_geroj.webp",
+            "hash": "medium_geroj_d6c2aefed7",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 576,
+            "height": 768,
+            "size": 16.95,
+            "sizeInBytes": 16952,
+            "url": "/uploads/medium_geroj_d6c2aefed7.webp"
+          },
+          "xsmall": {
+            "name": "xsmall_geroj.webp",
+            "hash": "xsmall_geroj_d6c2aefed7",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 240,
+            "height": 320,
+            "size": 6,
+            "sizeInBytes": 5996,
+            "url": "/uploads/xsmall_geroj_d6c2aefed7.webp"
+          }
+        },
+        "hash": "geroj_d6c2aefed7",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 31.99,
+        "url": "/uploads/geroj_d6c2aefed7.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-12-01T01:41:16.294Z",
+        "updatedAt": "2026-12-01T01:41:16.294Z",
+        "publishedAt": "2026-12-01T01:41:16.294Z"
+      },
+      "heroButtons": [
+        {
+          "id": 15,
+          "label": "Записаться на консультацию",
+          "url": "https://t.me/katja_lami",
+          "variant": "primary",
+          "openInNewTab": true
+        },
+        {
+          "id": 16,
+          "label": "Смотреть «было / стало»",
+          "url": "#raboty",
+          "variant": "secondary",
+          "openInNewTab": false
+        }
+      ],
+      "masterImage": {
+        "id": 3,
+        "documentId": "pkzqm790rpithcye0vm4yrw6",
+        "name": "master.webp",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 800,
+        "height": 1000,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_master.webp",
+            "hash": "thumbnail_master_9860da8c0e",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 125,
+            "height": 156,
+            "size": 2.67,
+            "sizeInBytes": 2670,
+            "url": "/uploads/thumbnail_master_9860da8c0e.webp"
+          },
+          "medium": {
+            "name": "medium_master.webp",
+            "hash": "medium_master_9860da8c0e",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 614,
+            "height": 768,
+            "size": 16.45,
+            "sizeInBytes": 16448,
+            "url": "/uploads/medium_master_9860da8c0e.webp"
+          },
+          "xsmall": {
+            "name": "xsmall_master.webp",
+            "hash": "xsmall_master_9860da8c0e",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 256,
+            "height": 320,
+            "size": 6.3,
+            "sizeInBytes": 6302,
+            "url": "/uploads/xsmall_master_9860da8c0e.webp"
+          },
+          "small": {
+            "name": "small_master.webp",
+            "hash": "small_master_9860da8c0e",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 384,
+            "height": 480,
+            "size": 9.67,
+            "sizeInBytes": 9668,
+            "url": "/uploads/small_master_9860da8c0e.webp"
+          }
+        },
+        "hash": "master_9860da8c0e",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 23.95,
+        "url": "/uploads/master_9860da8c0e.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-12-01T01:42:25.859Z",
+        "updatedAt": "2026-12-01T01:42:25.859Z",
+        "publishedAt": "2026-12-01T01:42:25.859Z"
+      },
+      "benefits": [
+        {
+          "id": 31,
+          "title": "Бесплатная консультация и эскиз",
+          "description": "Перед любой процедуре",
+          "sortOrder": 0
+        },
+        {
+          "id": 32,
+          "title": "Перекрытие синих, серых и цветных бровей",
+          "description": "Сложные случаи — наша специализация",
+          "sortOrder": 1
+        },
+        {
+          "id": 33,
+          "title": "Трихопигментация",
+          "description": "Имитация волосков при выпадении",
+          "sortOrder": 2
+        },
+        {
+          "id": 34,
+          "title": "Подарочные сертификаты на любую услугу",
+          "description": "Идеальный подарок",
+          "sortOrder": 3
+        },
+        {
+          "id": 35,
+          "title": "Оплата картой или наличными",
+          "description": "Удобный способ расчета",
+          "sortOrder": 4
+        },
+        {
+          "id": 36,
+          "title": "Парковка рядом, Wi-Fi в студии",
+          "description": "Комфорт для клиентов",
+          "sortOrder": 5
+        }
+      ],
+      "sectionTitles": {
+        "id": 9,
+        "servicesTitle": "Зоны и цены",
+        "portfolioTitle": "Было / стало",
+        "galleryTitle": "Галерея работ",
+        "reviewsTitle": "Отзывы",
+        "trainingTitle": "Обучение",
+        "faqTitle": "Вопросы"
+      },
+      "seo": {
+        "id": 11,
+        "metaTitle": "Студия перманентного макияжа Екатерины Богатко, Лида",
+        "metaDescription": "Брови, губы, веки и исправление старого татуажа. Мастер-инструктор Екатерина. Бесплатная консультация и эскиз.",
+        "canonicalUrl": null,
+        "noIndex": false
+      }
+    },
+    "meta": {}
+  }
+}

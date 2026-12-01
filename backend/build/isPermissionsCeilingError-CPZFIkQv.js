@@ -1,0 +1,1 @@
+import{bc as i}from"./strapi-CdKo6U2_.js";const e="strapi-super-admin",r=s=>i(s)&&s.name==="ForbiddenError"&&typeof s.details=="object"&&s.details!==null&&Array.isArray(s.details.permissions);export{e as S,r as i};

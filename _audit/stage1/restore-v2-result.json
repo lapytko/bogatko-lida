@@ -1,0 +1,137 @@
+{
+  "mode": "apply",
+  "updated": [
+    {
+      "uid": "api::homepage.homepage",
+      "documentId": "nzzptbxokn1bc0p3wktyw0eh"
+    },
+    {
+      "uid": "api::site-setting.site-setting",
+      "documentId": "aksf6fbdg9hb62u3854dpq4u"
+    },
+    {
+      "uid": "api::service.service",
+      "documentId": "u227odxr8c5n2sq8lase0q24"
+    },
+    {
+      "uid": "api::service.service",
+      "documentId": "qmdeeqkj35231b58n98qlmyn"
+    },
+    {
+      "uid": "api::service.service",
+      "documentId": "etaq4qzix1630qpzwtvvhcwq"
+    },
+    {
+      "uid": "api::service.service",
+      "documentId": "que1lf9zsrq1d57vjccdm0j5"
+    },
+    {
+      "uid": "api::service.service",
+      "documentId": "z06t78l1gmwrbv2kf4ifdefm"
+    },
+    {
+      "uid": "api::service.service",
+      "documentId": "km9kxqvoqskaqnbtpy1k9irn"
+    },
+    {
+      "uid": "api::portfolio-work.portfolio-work",
+      "documentId": "mbsejugpwr0vrip1b1ahiw70"
+    },
+    {
+      "uid": "api::portfolio-work.portfolio-work",
+      "documentId": "e21yh3112qjkvvxhroreydvf"
+    },
+    {
+      "uid": "api::portfolio-work.portfolio-work",
+      "documentId": "khjepn562vwk3gyj5njwev07"
+    },
+    {
+      "uid": "api::portfolio-work.portfolio-work",
+      "documentId": "uf62hv6ag5cypka9z8pvx1vx"
+    },
+    {
+      "uid": "api::portfolio-work.portfolio-work",
+      "documentId": "tzl3jwfwv0sp23k6lirscvok"
+    },
+    {
+      "uid": "api::gallery-image.gallery-image",
+      "documentId": "xsw3xwtpzc89gyn5se0j4jet"
+    },
+    {
+      "uid": "api::gallery-image.gallery-image",
+      "documentId": "aez7l6wpns14z9iugprx6gog"
+    },
+    {
+      "uid": "api::gallery-image.gallery-image",
+      "documentId": "z6qc3lvgd7108w761idl7mcs"
+    },
+    {
+      "uid": "api::gallery-image.gallery-image",
+      "documentId": "rnnewkfnjgsdg3i8ri8qorzg"
+    },
+    {
+      "uid": "api::gallery-image.gallery-image",
+      "documentId": "r4z9w76kpcmufe6tlkjmdk23"
+    },
+    {
+      "uid": "api::review.review",
+      "documentId": "oszgztvn7l58mjc9w6fzaae6"
+    },
+    {
+      "uid": "api::review.review",
+      "documentId": "org4ipiuhkboc3bicukf6h0n"
+    },
+    {
+      "uid": "api::review.review",
+      "documentId": "zec1kc8apy5oxn4zh2bx2btj"
+    },
+    {
+      "uid": "api::review.review",
+      "documentId": "tccpwx5wu84xvu1zaqpcfwh8"
+    },
+    {
+      "uid": "api::training-course.training-course",
+      "documentId": "j9i7pswzpfaf7siyeuflfbyf"
+    },
+    {
+      "uid": "api::training-course.training-course",
+      "documentId": "bn7rk1ds09rmbceb88is54w1"
+    },
+    {
+      "uid": "api::training-course.training-course",
+      "documentId": "bobzojcj6vtedvrpsiz9imc5"
+    },
+    {
+      "uid": "api::faq.faq",
+      "documentId": "obdsarzu8q4ye18klgsssxx2"
+    },
+    {
+      "uid": "api::faq.faq",
+      "documentId": "cssm737tj0m5rcn8z6uo2gvo"
+    },
+    {
+      "uid": "api::faq.faq",
+      "documentId": "a4xltv39lqzy7xl2q0mi5013"
+    },
+    {
+      "uid": "api::faq.faq",
+      "documentId": "e9n3j3gx0lperz6be08gx1f7"
+    },
+    {
+      "uid": "api::faq.faq",
+      "documentId": "q1mh0uh06vkuvjs1ry3vp0rr"
+    },
+    {
+      "uid": "api::faq.faq",
+      "documentId": "r2zsrdeu97s0eztk2l4bnmu0"
+    }
+  ],
+  "skipped": [
+    {
+      "uid": "api::faq.faq",
+      "documentId": "phemzto3jy4kz0z9tp3181r1",
+      "reason": "owner test FAQ"
+    }
+  ],
+  "deferred": []
+}

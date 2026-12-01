@@ -26,6 +26,18 @@
       "type": "string",
       "required": false,
       "description": "Viber chat link"
+    },
+    "telegramHandle": {
+      "type": "string",
+      "required": false,
+      "maxLength": 60,
+      "description": "Telegram handle without @ (e.g. katja_lami)"
+    },
+    "instagramHandle": {
+      "type": "string",
+      "required": false,
+      "maxLength": 60,
+      "description": "Instagram handle without @ (e.g. ekarerina_bogatko_pm)"
     }
   }
 }

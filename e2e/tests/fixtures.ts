@@ -156,6 +156,9 @@ export class DbHelper {
   }
 
   async resetDatabase() {
+    if (process.env.ALLOW_LEGACY_DB_SCRIPTS !== '1') {
+      throw new Error('DbHelper.resetDatabase() выполняет DELETE FROM по всем таблицам и может удалить контент. См. backend/scripts/LEGACY_README.md. Используйте восстановление копии из _audit/baseline.');
+    }
     const Database = (await import('better-sqlite3')).default;
     const db = new Database(this.dbPath);
 

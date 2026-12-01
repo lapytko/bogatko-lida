@@ -1,0 +1,42 @@
+[
+  {
+    "name": "homepage",
+    "hasData": true,
+    "bodyLen": 994,
+    "errors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 http://127.0.0.1:1399/i18n/ai-localization-jobs/single-types/api::homepage.homepage",
+      "404 http://127.0.0.1:1399/content-manager/preview/url/api::homepage.homepage?locale=&status=draft"
+    ],
+    "url": "http://127.0.0.1:1399/admin/content-manager/single-types/api::homepage.homepage"
+  },
+  {
+    "name": "site-setting",
+    "hasData": true,
+    "bodyLen": 678,
+    "errors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 http://127.0.0.1:1399/i18n/ai-localization-jobs/single-types/api::site-setting.site-setting",
+      "404 http://127.0.0.1:1399/content-manager/preview/url/api::site-setting.site-setting?locale=&status=draft"
+    ],
+    "url": "http://127.0.0.1:1399/admin/content-manager/single-types/api::site-setting.site-setting"
+  },
+  {
+    "name": "service-1",
+    "hasData": false,
+    "bodyLen": 127,
+    "errors": [
+      "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    ],
+    "failed": [
+      "429 http://127.0.0.1:1399/admin/login"
+    ],
+    "url": "http://127.0.0.1:1399/admin/auth/login?redirectTo=%2Fcontent-manager%2Fcollection-types%2Fapi%3A%3Aservice.service"
+  }
+]

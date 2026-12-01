@@ -7,12 +7,4 @@ export default ({ env }) => ({
   webhooks: {
     populateRelations: env.bool('WEBHOOKS_POPULATE_RELATIONS', false),
   },
-  admin: {
-    path: env('ADMIN_PATH', '/admin'),
-    auth: {
-      secret: env('ADMIN_JWT_SECRET'),
-    },
-    serveAdminPanel: true,
-    favicon: '/favicon.ico',
-  },
 });

@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_direction_items",
+  "info": {
+    "displayName": "Direction Item",
+    "description": "How-to-get-there line",
+    "icon": "map"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true,
+      "maxLength": 200,
+      "description": "Direction text (e.g. Остановка «Районная поликлиника», 244 м)"
+    }
+  }
+}

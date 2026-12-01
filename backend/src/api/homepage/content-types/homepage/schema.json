@@ -21,7 +21,50 @@
       "type": "string",
       "required": false,
       "maxLength": 500,
-      "description": "Sub-headline"
+      "description": "Sub-headline. Accent convention: [[word]] -> italic, **word** -> bold"
+    },
+    "heroEyebrow": {
+      "type": "string",
+      "required": false,
+      "maxLength": 80,
+      "description": "Hero eyebrow text (e.g. Перманентный макияж в Лиде)"
+    },
+    "heroCaption": {
+      "type": "string",
+      "required": false,
+      "maxLength": 160,
+      "description": "Caption under hero photo"
+    },
+    "ratingCount": {
+      "type": "integer",
+      "required": false,
+      "min": 0,
+      "description": "Number of ratings (e.g. 10)"
+    },
+    "ratingLabel": {
+      "type": "string",
+      "required": false,
+      "maxLength": 80,
+      "description": "Rating label (e.g. оценок на Яндекс Картах)"
+    },
+    "masterRole": {
+      "type": "string",
+      "required": false,
+      "maxLength": 80,
+      "description": "Master role (e.g. мастер-инструктор)"
+    },
+    "masterQuoteAuthor": {
+      "type": "string",
+      "required": false,
+      "maxLength": 100,
+      "description": "Quote author"
+    },
+    "priceHighlights": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.price-highlight",
+      "required": false,
+      "description": "Price bar highlights (value + caption)"
     },
     "heroImage": {
       "type": "media",

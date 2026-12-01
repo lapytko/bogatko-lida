@@ -1,0 +1,66 @@
+{
+  "mode": "apply",
+  "homepage": {
+    "documentId": "nzzptbxokn1bc0p3wktyw0eh",
+    "applied": true
+  },
+  "siteSetting": {
+    "documentId": "aksf6fbdg9hb62u3854dpq4u",
+    "applied": true
+  },
+  "portfolio": [
+    {
+      "documentId": "mbsejugpwr0vrip1b1ahiw70",
+      "tabLabel": "Губы",
+      "applied": true
+    },
+    {
+      "documentId": "e21yh3112qjkvvxhroreydvf",
+      "tabLabel": "Стрелки",
+      "applied": true
+    },
+    {
+      "documentId": "khjepn562vwk3gyj5njwev07",
+      "tabLabel": "Старая стрелка",
+      "applied": true
+    },
+    {
+      "documentId": "uf62hv6ag5cypka9z8pvx1vx",
+      "tabLabel": "Серые брови",
+      "applied": true
+    },
+    {
+      "documentId": "tzl3jwfwv0sp23k6lirscvok",
+      "tabLabel": "Брови",
+      "applied": true
+    }
+  ],
+  "gallery": [
+    {
+      "documentId": "xsw3xwtpzc89gyn5se0j4jet",
+      "layout": "tall",
+      "applied": true
+    },
+    {
+      "documentId": "aez7l6wpns14z9iugprx6gog",
+      "layout": "default",
+      "applied": true
+    },
+    {
+      "documentId": "z6qc3lvgd7108w761idl7mcs",
+      "layout": "default",
+      "applied": true
+    },
+    {
+      "documentId": "rnnewkfnjgsdg3i8ri8qorzg",
+      "layout": "tall",
+      "applied": true
+    },
+    {
+      "documentId": "r4z9w76kpcmufe6tlkjmdk23",
+      "layout": "wide",
+      "applied": true
+    }
+  ],
+  "deferred": []
+}

@@ -1,0 +1,90 @@
+Skip to content
+Strapi DashboardWorkplace
+Home
+Content Manager
+Media Library
+Content-Type Builder
+Deploy
+Marketplace
+Settings
+AB
+Audit Bot
+Content Manager
+COLLECTION TYPES
+7
+FAQ
+Gallery Image
+Portfolio Work
+Review
+Service
+Training Course
+User
+SINGLE TYPES
+2
+Homepage
+Site Settings
+Back
+Homepage
+More actions
+Modified
+DRAFT
+PUBLISHED
+heroTitle*
+
+max. 100 characters
+
+
+heroDescription
+
+max. 500 characters
+
+
+heroImage
+Add asset
+Drag & drop an asset here
+heroButtons (0)
+No entry yet. Click to add one.
+rating
+
+min. 0 / max. 5
+
+
+masterName
+
+max. 80 characters
+
+
+masterDescription
+Headings
+Bold
+Italic
+Underline
+Strikethrough
+Bulleted list
+Numbered list
+More
+Preview mode
+​
+Expand
+masterImage
+Add asset
+Drag & drop an asset here
+masterQuote
+
+max. 500 characters
+
+
+benefits (0)
+No entry yet. Click to add one.
+sectionTitles*
+No entry yet. Click to add one.
+seo
+No entry yet. Click to add one.
+ENTRY
+Publish
+More document actions
+Save
+PREVIEW
+Set up preview
+
+The schemas have been successfully loaded

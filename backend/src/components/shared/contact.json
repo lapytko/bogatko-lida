@@ -41,6 +41,13 @@
       "type": "email",
       "required": false,
       "description": "Contact email"
+    },
+    "directions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.direction-item",
+      "required": false,
+      "description": "How to get there (stop, parking, hours note)"
     }
   }
 }

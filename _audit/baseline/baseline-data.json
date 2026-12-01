@@ -1,0 +1,304 @@
+{
+  "timestamp": "2026-12-01T03-22-34-711Z",
+  "srcShaBefore": "2a69b9a57dd5e25f89443d20d4c9ed18dcda1a9d8b4dbb4e2b34e0eea8fb954a",
+  "backupSha": "2a69b9a57dd5e25f89443d20d4c9ed18dcda1a9d8b4dbb4e2b34e0eea8fb954a",
+  "stats": {
+    "faqs": {
+      "total": 8,
+      "draft": 1,
+      "pub": 7,
+      "docIds": 7
+    },
+    "gallery_images": {
+      "total": 5,
+      "draft": 0,
+      "pub": 5,
+      "docIds": 5
+    },
+    "homepage": {
+      "total": 1,
+      "draft": 0,
+      "pub": 1,
+      "docIds": 1
+    },
+    "portfolio_works": {
+      "total": 5,
+      "draft": 0,
+      "pub": 5,
+      "docIds": 5
+    },
+    "reviews": {
+      "total": 4,
+      "draft": 0,
+      "pub": 4,
+      "docIds": 4
+    },
+    "services": {
+      "total": 6,
+      "draft": 0,
+      "pub": 6,
+      "docIds": 6
+    },
+    "site_settings": {
+      "total": 1,
+      "draft": 0,
+      "pub": 1,
+      "docIds": 1
+    },
+    "training_courses": {
+      "total": 3,
+      "draft": 0,
+      "pub": 3,
+      "docIds": 3
+    }
+  },
+  "nullCmps": {
+    "homepage_cmps": [
+      {
+        "id": 28,
+        "entity_id": 7,
+        "cmp_id": 7,
+        "field": "sectionTitles",
+        "component_type": null
+      },
+      {
+        "id": 29,
+        "entity_id": 7,
+        "cmp_id": 7,
+        "field": "seo",
+        "component_type": null
+      }
+    ]
+  },
+  "emptyCmps": {
+    "components_shared_contacts_cmps": 0
+  },
+  "dupMedia": [
+    {
+      "file_id": 4,
+      "related_id": 1,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 5,
+      "related_id": 2,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 6,
+      "related_id": 3,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 7,
+      "related_id": 4,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 8,
+      "related_id": 5,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 9,
+      "related_id": 6,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 10,
+      "related_id": 1,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "beforeImage",
+      "c": 2
+    },
+    {
+      "file_id": 11,
+      "related_id": 1,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "afterImage",
+      "c": 2
+    },
+    {
+      "file_id": 12,
+      "related_id": 2,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "beforeImage",
+      "c": 2
+    },
+    {
+      "file_id": 13,
+      "related_id": 2,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "afterImage",
+      "c": 2
+    },
+    {
+      "file_id": 14,
+      "related_id": 3,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "beforeImage",
+      "c": 2
+    },
+    {
+      "file_id": 15,
+      "related_id": 3,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "afterImage",
+      "c": 2
+    },
+    {
+      "file_id": 16,
+      "related_id": 4,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "beforeImage",
+      "c": 2
+    },
+    {
+      "file_id": 17,
+      "related_id": 4,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "afterImage",
+      "c": 2
+    },
+    {
+      "file_id": 18,
+      "related_id": 5,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "beforeImage",
+      "c": 2
+    },
+    {
+      "file_id": 19,
+      "related_id": 5,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "afterImage",
+      "c": 2
+    }
+  ],
+  "orphans": {
+    "components_shared_contacts": [
+      4
+    ],
+    "components_shared_coordinates": [
+      1
+    ],
+    "components_shared_features": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "components_shared_hero_buttons": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "components_shared_program_items": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "components_shared_seos": [
+      7
+    ]
+  },
+  "uploadsCount": 123,
+  "filesTableCount": 25,
+  "tables": [
+    "admin_permissions",
+    "admin_permissions_api_token_lnk",
+    "admin_permissions_role_lnk",
+    "admin_roles",
+    "admin_users",
+    "admin_users_roles_lnk",
+    "components_shared_contacts",
+    "components_shared_contacts_cmps",
+    "components_shared_coordinates",
+    "components_shared_features",
+    "components_shared_hero_buttons",
+    "components_shared_program_items",
+    "components_shared_section_titles",
+    "components_shared_seos",
+    "components_shared_social_links",
+    "faqs",
+    "files",
+    "files_folder_lnk",
+    "files_related_mph",
+    "gallery_images",
+    "homepage",
+    "homepage_cmps",
+    "i18n_locale",
+    "portfolio_works",
+    "reviews",
+    "services",
+    "site_settings",
+    "site_settings_cmps",
+    "sqlite_sequence",
+    "strapi_ai_localization_jobs",
+    "strapi_ai_metadata_jobs",
+    "strapi_api_token_permissions",
+    "strapi_api_token_permissions_token_lnk",
+    "strapi_api_tokens",
+    "strapi_api_tokens_admin_user_owner_lnk",
+    "strapi_audit_logs",
+    "strapi_audit_logs_user_lnk",
+    "strapi_core_store_settings",
+    "strapi_database_schema",
+    "strapi_history_versions",
+    "strapi_migrations",
+    "strapi_migrations_internal",
+    "strapi_release_actions",
+    "strapi_release_actions_release_lnk",
+    "strapi_releases",
+    "strapi_sessions",
+    "strapi_transfer_token_permissions",
+    "strapi_transfer_token_permissions_token_lnk",
+    "strapi_transfer_tokens",
+    "strapi_webhooks",
+    "strapi_workflows",
+    "strapi_workflows_stage_required_to_publish_lnk",
+    "strapi_workflows_stages",
+    "strapi_workflows_stages_permissions_lnk",
+    "strapi_workflows_stages_workflow_lnk",
+    "training_courses",
+    "training_courses_cmps",
+    "up_permissions",
+    "up_permissions_role_lnk",
+    "up_roles",
+    "up_users",
+    "up_users_role_lnk",
+    "upload_folders",
+    "upload_folders_parent_lnk"
+  ]
+}

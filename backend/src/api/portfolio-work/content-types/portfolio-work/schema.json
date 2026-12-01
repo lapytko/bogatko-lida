@@ -27,6 +27,12 @@
       "maxLength": 40,
       "description": "Category (e.g., Наращивание, Маникюр, Дизайн, Педикюр)"
     },
+    "tabLabel": {
+      "type": "string",
+      "required": false,
+      "maxLength": 40,
+      "description": "Before/after tab label (e.g. Губы, Стрелки)"
+    },
     "beforeImage": {
       "type": "media",
       "multiple": false,

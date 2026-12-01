@@ -1,4 +1,5 @@
 import { config } from './config.js';
+import { normalizeEntry, normalizeList } from './strapi.js';
 
 const logger = {
   log: (...args) => console.log('[API]', new Date().toISOString(), ...args),
@@ -16,54 +17,24 @@ function buildUrl(endpoint, params = {}) {
   return url.toString();
 }
 
-function getImageUrl(media) {
-  if (!media) return null;
-  if (typeof media === 'string') return media;
-  if (media.url) {
-    const url = media.url.startsWith('http') ? media.url : `${config.apiBaseUrl.replace('/api', '')}${media.url}`;
-    return url;
-  }
-  return null;
-}
-
-function getImageUrls(mediaArray) {
-  if (!Array.isArray(mediaArray)) return [];
-  return mediaArray.map(getImageUrl).filter(Boolean);
-}
-
-function safeText(text, fallback = '') {
-  if (text === null || text === undefined) return fallback;
-  return String(text).trim() || fallback;
-}
-
-function safeHtml(html, fallback = '') {
-  if (!html) return fallback;
-  return String(html).trim() || fallback;
-}
-
-function withTimeout(promise, ms, label) {
-  return Promise.race([
-    promise,
-    new Promise((_, reject) => setTimeout(() => reject(new Error(`${label}: timeout after ${ms}ms`)), ms))
-  ]);
-}
-
-async function fetchWithRetry(url, options = {}, retries = 1) {
+// Single request with AbortController timeout + one retry. No undeclared vars.
+async function request(path, params = {}, retries = 1) {
+  const url = buildUrl(path, params);
   for (let attempt = 0; attempt <= retries; attempt++) {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), config.requestTimeout);
     try {
-      const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), config.requestTimeout);
-      const response = await fetch(url, { ...options, signal: controller.signal });
+      const response = await fetch(url, { signal: controller.signal });
       clearTimeout(timeoutId);
-
       if (!response.ok) {
         const errorText = await response.text().catch(() => '');
         throw new Error(`HTTP ${response.status} ${response.statusText}: ${errorText}`);
       }
       return await response.json();
     } catch (err) {
+      clearTimeout(timeoutId);
       if (err.name === 'AbortError') {
-        err = new Error(`${label || 'Request'}: timeout after ${config.requestTimeout}ms`);
+        err = new Error(`Request timeout after ${config.requestTimeout}ms: ${url}`);
       }
       if (attempt === retries) {
         logger.error(`Failed after ${retries + 1} attempts:`, err.message);
@@ -75,158 +46,87 @@ async function fetchWithRetry(url, options = {}, retries = 1) {
   }
 }
 
+// Per-source fetch wrapper returning { status, data, error }.
+async function source(name, path, params, pick) {
+  try {
+    const json = await request(path, params);
+    const data = pick(json);
+    const empty = data == null || (Array.isArray(data) && data.length === 0);
+    logger.log(`${name} loaded`, empty ? '(empty)' : '');
+    return { status: empty ? 'empty' : 'ok', data, error: null };
+  } catch (err) {
+    logger.error(`${name} failed:`, err.message);
+    return { status: 'error', data: null, error: err.message };
+  }
+}
+
+const POP = {
+  homepage: {
+    'populate[heroImage]': 'true',
+    'populate[masterImage]': 'true',
+    'populate[heroButtons]': 'true',
+    'populate[benefits][populate]': 'icon',
+    'populate[sectionTitles]': 'true',
+    'populate[seo][populate]': 'ogImage',
+  },
+  siteSetting: {
+    'populate[logo]': 'true',
+    'populate[contact][populate]': 'coordinates',
+    'populate[socialLinks]': 'true',
+    'populate[seo][populate]': 'ogImage',
+  },
+};
+
 export async function getHomepage() {
-  try {
-    const url = buildUrl('/homepage', {
-      'populate': '*'
-    });
-    const data = await withTimeout(fetchWithRetry(url), config.requestTimeout, 'getHomepage');
-    logger.log('Homepage loaded');
-    return data?.data || null;
-  } catch (err) {
-    logger.error('getHomepage failed:', err);
-    return null;
-  }
+  return source('Homepage', '/homepage', POP.homepage, j => normalizeEntry(j?.data));
 }
-
 export async function getSiteSettings() {
-  try {
-    const url = buildUrl('/site-setting', {
-      'populate': '*'
-    });
-    const data = await withTimeout(fetchWithRetry(url), config.requestTimeout, 'getSiteSettings');
-    logger.log('Site settings loaded');
-    return data?.data || null;
-  } catch (err) {
-    logger.error('getSiteSettings failed:', err);
-    return null;
-  }
+  return source('SiteSettings', '/site-setting', POP.siteSetting, j => normalizeEntry(j?.data));
 }
-
 export async function getServices() {
-  try {
-    const url = buildUrl('/services', {
-      'filters[isActive][$eq]': 'true',
-      'sort': 'sortOrder:asc',
-      'populate[image]': '*',
-      'pagination[pageSize]': 50
-    });
-    const data = await withTimeout(fetchWithRetry(url), config.requestTimeout, 'getServices');
-    logger.log('Services loaded:', data?.data?.length || 0);
-    return data?.data || [];
-  } catch (err) {
-    logger.error('getServices failed:', err);
-    return [];
-  }
+  return source('Services', '/services', {
+    'filters[isActive][$eq]': 'true', sort: 'sortOrder:asc',
+    'populate[image]': 'true', 'pagination[pageSize]': 50,
+  }, j => normalizeList(j));
 }
-
 export async function getPortfolioWorks() {
-  try {
-    const url = buildUrl('/portfolio-works', {
-      'filters[isActive][$eq]': 'true',
-      'sort': 'sortOrder:asc',
-      'populate[beforeImage]': '*',
-      'populate[afterImage]': '*',
-      'pagination[pageSize]': 50
-    });
-    const data = await withTimeout(fetchWithRetry(url), config.requestTimeout, 'getPortfolioWorks');
-    logger.log('Portfolio works loaded:', data?.data?.length || 0);
-    return data?.data || [];
-  } catch (err) {
-    logger.error('getPortfolioWorks failed:', err);
-    return [];
-  }
+  return source('Portfolio', '/portfolio-works', {
+    'filters[isActive][$eq]': 'true', sort: 'sortOrder:asc',
+    'populate[beforeImage]': 'true', 'populate[afterImage]': 'true', 'pagination[pageSize]': 50,
+  }, j => normalizeList(j));
 }
-
 export async function getGalleryImages() {
-  try {
-    const url = buildUrl('/gallery-images', {
-      'filters[isActive][$eq]': 'true',
-      'sort': 'sortOrder:asc',
-      'populate[image]': '*',
-      'pagination[pageSize]': 50
-    });
-    const data = await withTimeout(fetchWithRetry(url), config.requestTimeout, 'getGalleryImages');
-    logger.log('Gallery images loaded:', data?.data?.length || 0);
-    return data?.data || [];
-  } catch (err) {
-    logger.error('getGalleryImages failed:', err);
-    return [];
-  }
+  return source('Gallery', '/gallery-images', {
+    'filters[isActive][$eq]': 'true', sort: 'sortOrder:asc',
+    'populate[image]': 'true', 'pagination[pageSize]': 50,
+  }, j => normalizeList(j));
 }
-
 export async function getReviews() {
-  try {
-    const url = buildUrl('/reviews', {
-      'filters[isActive][$eq]': 'true',
-      'sort': 'sortOrder:asc,reviewDate:desc',
-      'pagination[pageSize]': 50
-    });
-    const data = await withTimeout(fetchWithRetry(url), config.requestTimeout, 'getReviews');
-    logger.log('Reviews loaded:', data?.data?.length || 0);
-    return data?.data || [];
-  } catch (err) {
-    logger.error('getReviews failed:', err);
-    return [];
-  }
+  return source('Reviews', '/reviews', {
+    'filters[isActive][$eq]': 'true', sort: 'sortOrder:asc,reviewDate:desc', 'pagination[pageSize]': 50,
+  }, j => normalizeList(j));
 }
-
 export async function getTrainingCourses() {
-  try {
-    const url = buildUrl('/training-courses', {
-      'filters[isActive][$eq]': 'true',
-      'sort': 'sortOrder:asc',
-      'populate[image]': '*',
-      'populate[program]': '*',
-      'pagination[pageSize]': 50
-    });
-    const data = await withTimeout(fetchWithRetry(url), config.requestTimeout, 'getTrainingCourses');
-    logger.log('Training courses loaded:', data?.data?.length || 0);
-    return data?.data || [];
-  } catch (err) {
-    logger.error('getTrainingCourses failed:', err);
-    return [];
-  }
+  return source('Training', '/training-courses', {
+    'filters[isActive][$eq]': 'true', sort: 'sortOrder:asc',
+    'populate[image]': 'true', 'populate[program]': 'true', 'pagination[pageSize]': 50,
+  }, j => normalizeList(j));
 }
-
 export async function getFaqs() {
-  try {
-    const url = buildUrl('/faqs', {
-      'filters[isActive][$eq]': 'true',
-      'sort': 'sortOrder:asc',
-      'pagination[pageSize]': 50
-    });
-    const data = await withTimeout(fetchWithRetry(url), config.requestTimeout, 'getFaqs');
-    logger.log('FAQs loaded:', data?.data?.length || 0);
-    return data?.data || [];
-  } catch (err) {
-    logger.error('getFaqs failed:', err);
-    return [];
-  }
+  return source('Faqs', '/faqs', {
+    'filters[isActive][$eq]': 'true', sort: 'sortOrder:asc', 'pagination[pageSize]': 50,
+  }, j => normalizeList(j));
 }
 
+// Parallel independent load; one failure does not affect others.
 export async function loadAllData() {
-  const [homepage, siteSettings, services, portfolio, gallery, reviews, training, faqs] = await Promise.allSettled([
-    getHomepage(),
-    getSiteSettings(),
-    getServices(),
-    getPortfolioWorks(),
-    getGalleryImages(),
-    getReviews(),
-    getTrainingCourses(),
-    getFaqs()
+  const [homepage, siteSettings, services, portfolio, gallery, reviews, training, faqs] = await Promise.all([
+    getHomepage(), getSiteSettings(), getServices(), getPortfolioWorks(),
+    getGalleryImages(), getReviews(), getTrainingCourses(), getFaqs(),
   ]);
-
-  return {
-    homepage: homepage.status === 'fulfilled' ? homepage.value : null,
-    siteSettings: siteSettings.status === 'fulfilled' ? siteSettings.value : null,
-    services: services.status === 'fulfilled' ? services.value : [],
-    portfolio: portfolio.status === 'fulfilled' ? portfolio.value : [],
-    gallery: gallery.status === 'fulfilled' ? gallery.value : [],
-    reviews: reviews.status === 'fulfilled' ? reviews.value : [],
-    training: training.status === 'fulfilled' ? training.value : [],
-    faqs: faqs.status === 'fulfilled' ? faqs.value : []
-  };
+  return { homepage, siteSettings, services, portfolio, gallery, reviews, training, faqs };
 }
 
-export { config, logger, buildUrl, getImageUrl, getImageUrls, safeText, safeHtml, withTimeout };
+export { config, logger, buildUrl };
+// Backwards-compat re-export (single implementation now lives in strapi.js)
+export { mediaUrl as getImageUrl } from './strapi.js';

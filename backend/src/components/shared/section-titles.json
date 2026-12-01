@@ -48,6 +48,66 @@
       "maxLength": 60,
       "default": "FAQ",
       "description": "FAQ section heading"
+    },
+    "portfolioHeading": {
+      "type": "string",
+      "required": false,
+      "maxLength": 120,
+      "description": "Portfolio heading. Accent convention: [[word]] -> italic"
+    },
+    "portfolioSubtitle": {
+      "type": "string",
+      "required": false,
+      "maxLength": 200,
+      "description": "Portfolio subtitle"
+    },
+    "servicesHeading": {
+      "type": "string",
+      "required": false,
+      "maxLength": 120,
+      "description": "Services heading. Accent convention: [[word]] -> italic"
+    },
+    "servicesSubtitle": {
+      "type": "string",
+      "required": false,
+      "maxLength": 200,
+      "description": "Services subtitle"
+    },
+    "servicesNote": {
+      "type": "string",
+      "required": false,
+      "maxLength": 200,
+      "description": "Services price note"
+    },
+    "reviewsHeading": {
+      "type": "string",
+      "required": false,
+      "maxLength": 120,
+      "description": "Reviews heading. Accent convention: [[word]] -> italic"
+    },
+    "trainingHeading": {
+      "type": "string",
+      "required": false,
+      "maxLength": 120,
+      "description": "Training heading. Accent convention: [[word]] -> italic"
+    },
+    "trainingSubtitle": {
+      "type": "string",
+      "required": false,
+      "maxLength": 200,
+      "description": "Training subtitle"
+    },
+    "faqHeading": {
+      "type": "string",
+      "required": false,
+      "maxLength": 120,
+      "description": "FAQ heading"
+    },
+    "contactsEyebrow": {
+      "type": "string",
+      "required": false,
+      "maxLength": 120,
+      "description": "Contacts eyebrow"
     }
   }
 }

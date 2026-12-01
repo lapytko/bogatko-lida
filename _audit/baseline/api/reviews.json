@@ -1,0 +1,73 @@
+{
+  "name": "reviews",
+  "url": "http://127.0.0.1:1399/api/reviews?filters[isActive][$eq]=true&sort=sortOrder:asc,reviewDate:desc&pagination[pageSize]=50",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "id": 1,
+        "documentId": "oszgztvn7l58mjc9w6fzaae6",
+        "author": "Анна",
+        "reviewText": "Екатерина — настоящий профессионал! Делала перманент бровей, результат превзошел ожидания. Форма идеальная, цвет натуральный. Спасибо!",
+        "rating": 5,
+        "reviewDate": "2024-01-15",
+        "source": "yandex",
+        "sortOrder": 0,
+        "isActive": true,
+        "createdAt": "2026-12-01T00:50:59.684Z",
+        "updatedAt": "2026-12-01T00:50:59.684Z",
+        "publishedAt": "2026-12-01T00:50:59.684Z"
+      },
+      {
+        "id": 2,
+        "documentId": "org4ipiuhkboc3bicukf6h0n",
+        "author": "Мария",
+        "reviewText": "Исправила старый синий татуаж бровей. Очень тщательно подходила к выбору пигмента, результат натуральный. Рекомендую!",
+        "rating": 5,
+        "reviewDate": "2024-03-20",
+        "source": "yandex",
+        "sortOrder": 1,
+        "isActive": true,
+        "createdAt": "2026-12-01T00:50:59.691Z",
+        "updatedAt": "2026-12-01T00:50:59.691Z",
+        "publishedAt": "2026-12-01T00:50:59.691Z"
+      },
+      {
+        "id": 3,
+        "documentId": "zec1kc8apy5oxn4zh2bx2btj",
+        "author": "Елена",
+        "reviewText": "Делала ламинирование ресниц — очень нравится эффект! Екатерина объяснила всё, как ухаживать. Уютная студия, приятная атмосфера.",
+        "rating": 5,
+        "reviewDate": "2024-05-10",
+        "source": "instagram",
+        "sortOrder": 2,
+        "isActive": true,
+        "createdAt": "2026-12-01T00:50:59.697Z",
+        "updatedAt": "2026-12-01T00:50:59.697Z",
+        "publishedAt": "2026-12-01T00:50:59.697Z"
+      },
+      {
+        "id": 4,
+        "documentId": "tccpwx5wu84xvu1zaqpcfwh8",
+        "author": "Ольга",
+        "reviewText": "Перекрыла старую стрелку на глазах. Ровно, симметрично, цвет идеально подошел. Екатерина мастер золотых рук!",
+        "rating": 5,
+        "reviewDate": "2023-11-05",
+        "source": "yandex",
+        "sortOrder": 3,
+        "isActive": true,
+        "createdAt": "2026-12-01T00:50:59.701Z",
+        "updatedAt": "2026-12-01T00:50:59.701Z",
+        "publishedAt": "2026-12-01T00:50:59.701Z"
+      }
+    ],
+    "meta": {
+      "pagination": {
+        "page": 1,
+        "pageSize": 50,
+        "pageCount": 1,
+        "total": 4
+      }
+    }
+  }
+}

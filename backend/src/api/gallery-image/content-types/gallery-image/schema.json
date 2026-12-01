@@ -35,6 +35,13 @@
       "maxLength": 200,
       "description": "Optional caption"
     },
+    "layout": {
+      "type": "enumeration",
+      "enum": ["default", "tall", "wide"],
+      "default": "default",
+      "required": false,
+      "description": "Gallery layout class (default/tall/wide)"
+    },
     "sortOrder": {
       "type": "integer",
       "required": true,

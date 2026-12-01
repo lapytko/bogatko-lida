@@ -1,0 +1,43 @@
+{
+  "mode": "apply",
+  "plan": [
+    {
+      "table": "homepage_cmps",
+      "id": 28,
+      "entity_id": 7,
+      "cmp_id": 7,
+      "field": "sectionTitles",
+      "hasValidDuplicate": true,
+      "validId": 30
+    },
+    {
+      "table": "homepage_cmps",
+      "id": 29,
+      "entity_id": 7,
+      "cmp_id": 7,
+      "field": "seo",
+      "hasValidDuplicate": true,
+      "validId": 31
+    }
+  ],
+  "deletable": [
+    {
+      "table": "homepage_cmps",
+      "id": 28
+    },
+    {
+      "table": "homepage_cmps",
+      "id": 29
+    }
+  ],
+  "deleted": [
+    {
+      "table": "homepage_cmps",
+      "id": 28
+    },
+    {
+      "table": "homepage_cmps",
+      "id": 29
+    }
+  ]
+}

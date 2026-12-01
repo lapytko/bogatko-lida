@@ -1,0 +1,11 @@
+import { createRequire } from 'node:module';
+const require = createRequire('G:/chernovik-9f79de019f99d0a609c9d5363b6926b7855871ab/bogatko-lida/backend/package.json');
+const D = require('better-sqlite3');
+const db = new D('G:/chernovik-9f79de019f99d0a609c9d5363b6926b7855871ab/bogatko-lida/_audit/work/data.copy8.db', { readonly: true });
+const tabs = db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND (name LIKE '%price_highlight%' OR name LIKE '%direction_item%')").all().map(r => r.name);
+console.log('new tables:', JSON.stringify(tabs));
+const cols = db.prepare('PRAGMA table_info(homepage)').all().map(c => c.name);
+console.log('homepage new cols:', cols.filter(c => /hero_eyebrow|hero_caption|rating_count|rating_label|master_role|master_quote_author/.test(c)));
+const stCols = db.prepare('PRAGMA table_info(components_shared_section_titles)').all().map(c => c.name);
+console.log('section_titles new cols:', stCols.filter(c => /heading|subtitle|note|eyebrow/.test(c)));
+db.close();

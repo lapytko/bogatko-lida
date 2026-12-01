@@ -1,0 +1,110 @@
+{
+  "name": "site-setting",
+  "url": "http://127.0.0.1:1399/api/site-setting?populate=*",
+  "status": 200,
+  "body": {
+    "data": {
+      "id": 3,
+      "documentId": "aksf6fbdg9hb62u3854dpq4u",
+      "studioName": "Студия Екатерины Богатко",
+      "copyrightText": "© 2026 Студия Екатерины Богатко. Все права защищены.",
+      "createdAt": "2026-12-01T03:28:22.245Z",
+      "updatedAt": "2026-12-01T03:40:27.570Z",
+      "publishedAt": "2026-12-01T03:40:27.588Z",
+      "contact": {
+        "id": 7,
+        "phone": "+375 29 851-67-56",
+        "address": "г. Лида, ул. 7 Ноября, 8к1",
+        "openingHours": "Вт–Сб 11:00–20:00",
+        "yandexMapsUrl": "https://yandex.ru/maps/org/56931972974/",
+        "email": "ekaterina.bogatko@example.com"
+      },
+      "socialLinks": {
+        "id": 6,
+        "telegramUrl": "https://t.me/katja_lami",
+        "instagramUrl": "https://www.instagram.com/ekarerina_bogatko_pm",
+        "whatsappUrl": "https://wa.me/375298516756",
+        "viberUrl": "viber://chat?number=%2B375298516756"
+      },
+      "logo": {
+        "id": 25,
+        "documentId": "mgkj2dcfzifw1xijbaat9728",
+        "name": "og.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1200,
+        "height": 630,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_og.png",
+            "hash": "thumbnail_og_91a7230c91",
+            "ext": ".png",
+            "mime": "image/png",
+            "path": null,
+            "width": 245,
+            "height": 129,
+            "size": 41.53,
+            "sizeInBytes": 41529,
+            "url": "/uploads/thumbnail_og_91a7230c91.png"
+          },
+          "xsmall": {
+            "name": "xsmall_og.png",
+            "hash": "xsmall_og_91a7230c91",
+            "ext": ".png",
+            "mime": "image/png",
+            "path": null,
+            "width": 320,
+            "height": 168,
+            "size": 64.35,
+            "sizeInBytes": 64345,
+            "url": "/uploads/xsmall_og_91a7230c91.png"
+          },
+          "small": {
+            "name": "small_og.png",
+            "hash": "small_og_91a7230c91",
+            "ext": ".png",
+            "mime": "image/png",
+            "path": null,
+            "width": 480,
+            "height": 252,
+            "size": 125.67,
+            "sizeInBytes": 125669,
+            "url": "/uploads/small_og_91a7230c91.png"
+          },
+          "medium": {
+            "name": "medium_og.png",
+            "hash": "medium_og_91a7230c91",
+            "ext": ".png",
+            "mime": "image/png",
+            "path": null,
+            "width": 768,
+            "height": 403,
+            "size": 289.39,
+            "sizeInBytes": 289388,
+            "url": "/uploads/medium_og_91a7230c91.png"
+          }
+        },
+        "hash": "og_91a7230c91",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 110.36,
+        "url": "/uploads/og_91a7230c91.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-12-01T01:45:57.855Z",
+        "updatedAt": "2026-12-01T01:45:57.855Z",
+        "publishedAt": "2026-12-01T01:45:57.855Z"
+      },
+      "seo": {
+        "id": 10,
+        "metaTitle": "Студия перманентного макияжа Екатерины Богатко, Лида",
+        "metaDescription": "Брови, губы, веки и исправление старого татуажа. Мастер-инструктор Екатерина. Бесплатная консультация и эскиз.",
+        "canonicalUrl": null,
+        "noIndex": false
+      }
+    },
+    "meta": {}
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "mode": "apply",
+  "coordinates": {
+    "documentId": "aksf6fbdg9hb62u3854dpq4u",
+    "wouldSet": {
+      "phone": "+375 29 851-67-56",
+      "address": "г. Лида, ул. 7 Ноября, 8к1",
+      "openingHours": "Вт–Сб 11:00–20:00",
+      "yandexMapsUrl": "https://yandex.ru/maps/org/56931972974/",
+      "email": "ekaterina.bogatko@example.com",
+      "coordinates": {
+        "lat": 53.892285,
+        "lng": 25.294299
+      }
+    },
+    "applied": true
+  },
+  "homepageResave": {
+    "documentId": "nzzptbxokn1bc0p3wktyw0eh",
+    "applied": true
+  },
+  "mediaDuplicates": [
+    {
+      "file_id": 4,
+      "related_id": 1,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 5,
+      "related_id": 2,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 6,
+      "related_id": 3,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 7,
+      "related_id": 4,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 8,
+      "related_id": 5,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 9,
+      "related_id": 6,
+      "related_type": "api::service.service",
+      "field": "image",
+      "c": 2
+    },
+    {
+      "file_id": 10,
+      "related_id": 1,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "beforeImage",
+      "c": 2
+    },
+    {
+      "file_id": 11,
+      "related_id": 1,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "afterImage",
+      "c": 2
+    },
+    {
+      "file_id": 12,
+      "related_id": 2,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "beforeImage",
+      "c": 2
+    },
+    {
+      "file_id": 13,
+      "related_id": 2,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "afterImage",
+      "c": 2
+    },
+    {
+      "file_id": 14,
+      "related_id": 3,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "beforeImage",
+      "c": 2
+    },
+    {
+      "file_id": 15,
+      "related_id": 3,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "afterImage",
+      "c": 2
+    },
+    {
+      "file_id": 16,
+      "related_id": 4,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "beforeImage",
+      "c": 2
+    },
+    {
+      "file_id": 17,
+      "related_id": 4,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "afterImage",
+      "c": 2
+    },
+    {
+      "file_id": 18,
+      "related_id": 5,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "beforeImage",
+      "c": 2
+    },
+    {
+      "file_id": 19,
+      "related_id": 5,
+      "related_type": "api::portfolio-work.portfolio-work",
+      "field": "afterImage",
+      "c": 2
+    }
+  ],
+  "orphans": {}
+}

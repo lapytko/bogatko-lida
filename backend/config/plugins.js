@@ -2,9 +2,7 @@ export default ({ env }) => ({
   upload: {
     config: {
       provider: 'local',
-      providerOptions: {
-        sizeLimit: 10 * 1024 * 1024,
-      },
+      sizeLimit: 10 * 1024 * 1024,
       actionOptions: {
         upload: {
           allowedMimeTypes: ['image/jpeg', 'image/png', 'image/webp', 'image/avif'],

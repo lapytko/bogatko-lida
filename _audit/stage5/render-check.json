@@ -1,0 +1,26 @@
+{
+  "res": {
+    "services": 6,
+    "portfolioTabs": 5,
+    "gallery": 5,
+    "reviews": 4,
+    "training": 3,
+    "faqs": 7,
+    "contactsSocial": 5,
+    "footerLogo": true,
+    "heroImg": "http://127.0.0.1:1399/uploads/geroj_d6c2aefed7.webp",
+    "siteDataStatus": {
+      "hero": "ok",
+      "siteSettings": "ok",
+      "services": "ok",
+      "portfolio": "ok",
+      "gallery": "ok",
+      "master": "ok",
+      "reviews": "ok",
+      "training": "ok",
+      "faqs": "ok"
+    },
+    "overlayDisplay": "none"
+  },
+  "errors": []
+}

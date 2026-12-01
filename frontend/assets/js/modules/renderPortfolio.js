@@ -1,3 +1,6 @@
+import { esc, inline, rich } from './safe.js';
+
+// One tab per work (not per category). Click handling lives in beforeAfter.js (single implementation).
 export function renderPortfolio(data) {
   const section = document.querySelector('section.svet#raboty .ob');
   if (!section) return;
@@ -6,62 +9,47 @@ export function renderPortfolio(data) {
   if (!portfolio || !portfolio.length) return;
 
   const titles = data.sectionTitles || {};
+
+  // Section eyebrow
   const zag = section.querySelector('.zag');
   if (zag) {
-    const h2 = zag.querySelector('h2');
-    if (h2 && titles.portfolioTitle) {
-      h2.innerHTML = `Потяните шторку и&nbsp;сравните <em>сами</em>`;
-    }
     const nadp = zag.querySelector('.nadp');
     if (nadp && titles.portfolioTitle) {
       nadp.textContent = titles.portfolioTitle;
     }
   }
 
+  // Section heading with [[...]] -> <em>
+  if (zag && titles.portfolioHeading) {
+    const h2 = zag.querySelector('h2');
+    if (h2) h2.innerHTML = inline(titles.portfolioHeading);
+  }
+
+  // Section subtitle
+  if (zag && titles.portfolioSubtitle) {
+    const mut = zag.querySelector('.mut');
+    if (mut) mut.innerHTML = rich(titles.portfolioSubtitle);
+  }
+
   const tabs = section.querySelector('.vkl');
   const shtorka = document.getElementById('shtorka');
   const podp = document.getElementById('ba-podp');
-
   if (!tabs || !shtorka || !podp) return;
 
-  const categories = [...new Set(portfolio.map(p => p.category).filter(Boolean))];
-  const uniqueWorks = categories.map(cat => portfolio.find(p => p.category === cat)).filter(Boolean);
+  // tab label: tabLabel, else category if unique among works, else title
+  const catCount = {};
+  portfolio.forEach(p => { if (p.category) catCount[p.category] = (catCount[p.category] || 0) + 1; });
+  const label = (w) => w.tabLabel || (w.category && catCount[w.category] === 1 ? w.category : (w.title || ''));
 
-  if (uniqueWorks.length === 0) return;
-
-  tabs.innerHTML = uniqueWorks.map((work, i) => `
-    <button type="button" role="tab" aria-selected="${i === 0 ? 'true' : 'false'}" data-i="${i}">${work.category}</button>
+  tabs.innerHTML = portfolio.map((work, i) => `
+    <button type="button" role="tab" aria-selected="${i === 0 ? 'true' : 'false'}" data-i="${i}">${esc(label(work))}</button>
   `).join('');
 
-  function updateWork(index) {
-    const work = uniqueWorks[index];
-    if (!work) return;
-
-    const doImg = shtorka.querySelector('.do');
-    const posleImg = shtorka.querySelector('.posle');
-
-    if (doImg) {
-      doImg.src = work.before;
-      doImg.alt = 'Было: ' + work.description;
-    }
-    if (posleImg) {
-      posleImg.src = work.after;
-      posleImg.alt = 'Стало: ' + work.description;
-    }
-    podp.textContent = work.description;
-  }
-
-  tabs.querySelectorAll('button').forEach((btn, i) => {
-    btn.addEventListener('click', () => {
-      tabs.querySelectorAll('button').forEach((b, j) => {
-        b.setAttribute('aria-selected', j === i ? 'true' : 'false');
-      });
-      updateWork(i);
-      shtorka.style.setProperty('--x', '50%');
-      const ruchka = shtorka.querySelector('.ruchka');
-      if (ruchka) ruchka.setAttribute('aria-valuenow', '50');
-    });
-  });
-
-  updateWork(0);
+  // initial work shown (click handling is in beforeAfter)
+  const first = portfolio[0];
+  const doImg = shtorka.querySelector('.do');
+  const posleImg = shtorka.querySelector('.posle');
+  if (doImg) { doImg.src = first.before; doImg.alt = 'Было: ' + (first.beforeAlt || first.description || ''); }
+  if (posleImg) { posleImg.src = first.after; posleImg.alt = 'Стало: ' + (first.afterAlt || first.description || ''); }
+  podp.textContent = first.description || '';
 }

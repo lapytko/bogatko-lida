@@ -1,0 +1,112 @@
+{
+  "name": "training-courses",
+  "url": "http://127.0.0.1:1399/api/training-courses?filters[isActive][$eq]=true&sort=sortOrder:asc&populate[image]=*&populate[program]=*&pagination[pageSize]=50",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "id": 1,
+        "documentId": "j9i7pswzpfaf7siyeuflfbyf",
+        "title": "Перманент с нуля",
+        "subtitle": "Индивидуально, около месяца",
+        "description": "<p>Полный курс обучения перманентному макияжу с нуля.</p>",
+        "duration": "около месяца",
+        "price": 450,
+        "sortOrder": 0,
+        "isActive": true,
+        "createdAt": "2026-12-01T00:50:59.705Z",
+        "updatedAt": "2026-12-01T00:50:59.705Z",
+        "publishedAt": "2026-12-01T00:50:59.705Z",
+        "image": null,
+        "program": [
+          {
+            "id": 12,
+            "text": "Брови база: 4 дня погружения и неделя онлайн, 5 моделей"
+          },
+          {
+            "id": 13,
+            "text": "Губы база: 2 дня, 3 модели"
+          },
+          {
+            "id": 14,
+            "text": "Межресничка: 1 день интенсивной отработки"
+          },
+          {
+            "id": 15,
+            "text": "Тест-драйв профессии: 5 часов, чтобы примерить её на себя"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "documentId": "bn7rk1ds09rmbceb88is54w1",
+        "title": "Повышение по перманенту",
+        "subtitle": "Для действующих мастеров",
+        "description": "<p>Мастер-классы для повышения квалификации.</p>",
+        "duration": "1 день",
+        "price": 600,
+        "sortOrder": 1,
+        "isActive": true,
+        "createdAt": "2026-12-01T00:50:59.710Z",
+        "updatedAt": "2026-12-01T00:50:59.710Z",
+        "publishedAt": "2026-12-01T00:50:59.710Z",
+        "image": null,
+        "program": [
+          {
+            "id": 16,
+            "text": "МК «Штрих, схема, контур»: работа над ошибками на латексе"
+          },
+          {
+            "id": 17,
+            "text": "МК брови, губы или глаза: 1 день, 1 модель"
+          },
+          {
+            "id": 18,
+            "text": "МК «Возрастная кожа»"
+          },
+          {
+            "id": 19,
+            "text": "МК «Перекрытие бровей»: работа с цветом"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "documentId": "bobzojcj6vtedvrpsiz9imc5",
+        "title": "Ламинирование и брови",
+        "subtitle": "Дополнительный доход в прайс",
+        "description": "<p>Курсы по ламинированию ресниц и бровисту.</p>",
+        "duration": "1–3 дня",
+        "price": 500,
+        "sortOrder": 2,
+        "isActive": true,
+        "createdAt": "2026-12-01T00:50:59.715Z",
+        "updatedAt": "2026-12-01T00:50:59.715Z",
+        "publishedAt": "2026-12-01T00:50:59.715Z",
+        "image": null,
+        "program": [
+          {
+            "id": 20,
+            "text": "Ламинирование ресниц: экспресс за 1 день или VIP-курс за 3 дня"
+          },
+          {
+            "id": 21,
+            "text": "Бровист: экспресс за 1 день, 3 отработки"
+          },
+          {
+            "id": 22,
+            "text": "МК по скорости и валикам"
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "pagination": {
+        "page": 1,
+        "pageSize": 50,
+        "pageCount": 1,
+        "total": 3
+      }
+    }
+  }
+}

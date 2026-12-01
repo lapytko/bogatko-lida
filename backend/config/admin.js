@@ -13,15 +13,26 @@ export default ({ env }) => ({
   },
   preview: {
     enabled: true,
-    url: env('FRONTEND_URL', 'http://localhost:3000'),
-    paths: {
-      homepage: '/',
-      service: '/services/:slug',
-      portfolioWork: '/portfolio/:id',
-      trainingCourse: '/training/:id',
+    config: {
+      allowedOrigins: [env('FRONTEND_URL', 'http://localhost:3000')],
+      async handler(uid, { documentId, locale, status }) {
+        // The public site is a single page; only homepage/site-setting have a preview.
+        if (uid === 'api::homepage.homepage' || uid === 'api::site-setting.site-setting') {
+          return env('FRONTEND_URL', 'http://localhost:3000') + '/';
+        }
+        return undefined;
+      },
     },
   },
   serveAdminPanel: true,
+  apiToken: {
+    salt: env('API_TOKEN_SALT'),
+  },
+  transfer: {
+    token: {
+      salt: env('TRANSFER_TOKEN_SALT'),
+    },
+  },
   auth: {
     secret: env('ADMIN_JWT_SECRET'),
   },

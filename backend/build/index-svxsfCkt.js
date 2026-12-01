@@ -1,0 +1,1 @@
+import{r as n,t as o}from"./index-DTVRHIH1.js";import{t as s}from"./index-C_puDxDZ.js";function m(a,e){n(2,arguments);var t=s(a),r=o(e);return isNaN(r)?new Date(NaN):(r&&t.setDate(t.getDate()+r),t)}export{m as a};

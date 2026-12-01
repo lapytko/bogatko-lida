@@ -17,6 +17,12 @@
       "maxLength": 100,
       "description": "Studio/brand name"
     },
+    "tagline": {
+      "type": "string",
+      "required": false,
+      "maxLength": 100,
+      "description": "Footer tagline (e.g. Перманентный макияж · Лида)"
+    },
     "contact": {
       "type": "component",
       "repeatable": false,

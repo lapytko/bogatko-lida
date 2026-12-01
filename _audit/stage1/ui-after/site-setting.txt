@@ -1,0 +1,58 @@
+Skip to content
+Strapi DashboardWorkplace
+Home
+Content Manager
+Media Library
+Content-Type Builder
+Deploy
+Marketplace
+Settings
+AB
+Audit Bot
+Content Manager
+COLLECTION TYPES
+7
+FAQ
+Gallery Image
+Portfolio Work
+Review
+Service
+Training Course
+User
+SINGLE TYPES
+2
+Homepage
+Site Settings
+Back
+Site Settings
+More actions
+Modified
+DRAFT
+PUBLISHED
+studioName*
+
+max. 100 characters
+
+
+contact*
+No entry yet. Click to add one.
+socialLinks
+No entry yet. Click to add one.
+logo
+Add asset
+Drag & drop an asset here
+copyrightText
+
+max. 200 characters
+
+
+seo
+No entry yet. Click to add one.
+ENTRY
+Publish
+More document actions
+Save
+PREVIEW
+Set up preview
+
+The schemas have been successfully loaded

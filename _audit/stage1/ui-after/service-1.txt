@@ -1,0 +1,9 @@
+English
+Welcome to Strapi!
+Log in to your Strapi account
+Email*
+Password*
+Show password
+Remember me
+Login
+Forgot your password?

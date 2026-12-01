@@ -1,3 +1,6 @@
+import { esc, inline, rich } from './safe.js';
+import { altFromMedia } from './seo.js';
+
 export function renderHero(data) {
   const section = document.querySelector('section.geroj .ob');
   if (!section) return;
@@ -5,36 +8,61 @@ export function renderHero(data) {
   const hero = data.hero;
   if (!hero) return;
 
-  const titleEl = section.querySelector('h1');
+  // Eyebrow
+  const eyebrowEl = section.querySelector('.geroj-txt .nadp');
+  if (eyebrowEl && hero.heroEyebrow) {
+    eyebrowEl.textContent = hero.heroEyebrow;
+  }
+
+  // Title with [[...]] -> <em> conversion
+  const titleEl = section.querySelector('.geroj-txt h1');
   if (titleEl && hero.title) {
-    titleEl.innerHTML = hero.title;
+    titleEl.innerHTML = inline(hero.title);
   }
 
-  const descEl = section.querySelector('.lead');
+  // Description with **...** -> <b> conversion
+  const descEl = section.querySelector('.geroj-txt .lead');
   if (descEl && hero.description) {
-    descEl.innerHTML = hero.description;
+    descEl.innerHTML = inline(hero.description);
   }
 
+  // Caption under master photo
+  const captionEl = section.querySelector('.geroj-foto .podp');
+  if (captionEl && hero.heroCaption) {
+    captionEl.innerHTML = `<b>${esc('Екатерина')}</b>${esc(hero.heroCaption)}`;
+  }
+
+  // Rating facts: "4,7 · 10 оценок на Яндекс Картах"
+  const factsEl = section.querySelector('.fakty');
+  if (factsEl) {
+    const ratingSpan = factsEl.querySelector('span:first-child');
+    if (ratingSpan && (hero.rating || hero.ratingCount)) {
+      const r = hero.rating ?? 4.7;
+      const c = hero.ratingCount ?? 10;
+      const label = hero.ratingLabel || 'оценок на Яндекс Картах';
+      ratingSpan.innerHTML = `${esc('★')} ${r.toFixed(1).replace('.', ',')} · ${c} ${esc(label)}`;
+    }
+  }
+
+  // Hero image with alt from CMS
   const imgEl = section.querySelector('.geroj-foto img');
   if (imgEl && hero.image) {
     imgEl.src = hero.image;
-    imgEl.alt = `Екатерина, мастер перманентного макияжа`;
+    const alt = altFromMedia(data.seo?.homepage?.heroImage || data.seo?.site?.heroImage, 'Екатерина, мастер перманентного макияжа');
+    if (alt) imgEl.alt = alt;
   }
 
-  const captionEl = section.querySelector('.podp');
-  if (captionEl && hero.masterName) {
-    captionEl.innerHTML = `<b>${hero.masterName}</b>${hero.masterDesc || 'Мастер-инструктор по перманенту и ламинированию'}`;
-  }
-
-  const factsEl = section.querySelector('.fakty');
-  if (factsEl && hero.facts) {
-    factsEl.innerHTML = hero.facts.map(f => `
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.52 2.3a.53.53 0 0 1 .96 0l2.31 4.68a2.12 2.12 0 0 0 1.6 1.16l5.16.75a.53.53 0 0 1 .3.91l-3.74 3.64a2.12 2.12 0 0 0-.61 1.88l.88 5.14a.53.53 0 0 1-.77.56l-4.62-2.43a2.12 2.12 0 0 0-1.97 0L6.4 21.02a.53.53 0 0 1-.77-.56l.88-5.14a2.12 2.12 0 0 0-.61-1.88L2.16 9.8a.53.53 0 0 1 .3-.91l5.16-.75a2.12 2.12 0 0 0 1.6-1.16z"/></svg>${f.text}</span>
-    `).join('');
-  }
-
+  // CTA button
   const ctaBtn = section.querySelector('.knopki .btn:first-child');
   if (ctaBtn && data.tg) {
     ctaBtn.href = data.tg;
+  }
+
+  // Price bar (.polosa) - rendered from hero.priceHighlights
+  const polosa = document.querySelector('.polosa .ob');
+  if (polosa && Array.isArray(hero.priceHighlights) && hero.priceHighlights.length) {
+    polosa.innerHTML = hero.priceHighlights.map(ph => `
+      <div><b>${esc(ph.value)}</b><span>${esc(ph.caption)}</span></div>
+    `).join('');
   }
 }
