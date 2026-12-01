@@ -1,0 +1,23 @@
+const Database = require('better-sqlite3');
+const db = new Database('.tmp/data.db');
+console.log('=== COMPONENTS ===');
+const comps = db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name LIKE 'components_%'").all();
+comps.forEach(c => console.log(c.name));
+
+console.log('\n=== SHARED FEATURES ===');
+console.log(db.prepare('SELECT * FROM components_shared_features').all());
+console.log('\n=== SHARED HERO BUTTONS ===');
+console.log(db.prepare('SELECT * FROM components_shared_hero_buttons').all());
+console.log('\n=== SHARED PROGRAM ITEMS ===');
+console.log(db.prepare('SELECT * FROM components_shared_program_items').all());
+console.log('\n=== SHARED SECTION TITLES ===');
+console.log(db.prepare('SELECT * FROM components_shared_section_titles').all());
+console.log('\n=== SHARED SEOS ===');
+console.log(db.prepare('SELECT * FROM components_shared_seos').all());
+console.log('\n=== SHARED CONTACTS ===');
+console.log(db.prepare('SELECT * FROM components_shared_contacts').all());
+console.log('\n=== SHARED SOCIAL LINKS ===');
+console.log(db.prepare('SELECT * FROM components_shared_social_links').all());
+console.log('\n=== SHARED COORDINATES ===');
+console.log(db.prepare('SELECT * FROM components_shared_coordinates').all());
+db.close();

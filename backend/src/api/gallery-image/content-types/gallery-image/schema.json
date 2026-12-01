@@ -13,17 +13,14 @@
       "sortOrder": "asc"
     }
   },
-  "pluginOptions": {
-    "i18n": {
-      "localized": true
-    }
-  },
   "attributes": {
     "image": {
       "type": "media",
       "multiple": false,
-      "required": true,
-      "allowedTypes": ["images"],
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ],
       "description": "Gallery photo"
     },
     "alt": {

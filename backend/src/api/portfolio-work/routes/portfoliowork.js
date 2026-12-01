@@ -1,0 +1,1 @@
+module.exports = { routes: [ { method: 'GET', path: '/portfolio-works', handler: 'portfolio-work.find', config: { auth: false } }, { method: 'GET', path: '/portfolio-works/:id', handler: 'portfolio-work.findOne', config: { auth: false } } ] };

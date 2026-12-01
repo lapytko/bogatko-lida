@@ -14,11 +14,6 @@
       "reviewDate": "desc"
     }
   },
-  "pluginOptions": {
-    "i18n": {
-      "localized": true
-    }
-  },
   "attributes": {
     "author": {
       "type": "string",
@@ -49,7 +44,13 @@
     "source": {
       "type": "enumeration",
       "required": true,
-      "enum": ["2gis", "yandex", "instagram", "telegram", "other"],
+      "enum": [
+        "twoGis",
+        "yandex",
+        "instagram",
+        "telegram",
+        "other"
+      ],
       "default": "other",
       "description": "Source platform"
     },

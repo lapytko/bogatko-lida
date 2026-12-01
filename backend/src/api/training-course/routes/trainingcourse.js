@@ -1,0 +1,1 @@
+module.exports = { routes: [ { method: 'GET', path: '/training-courses', handler: 'training-course.find', config: { auth: false } }, { method: 'GET', path: '/training-courses/:id', handler: 'training-course.findOne', config: { auth: false } } ] };

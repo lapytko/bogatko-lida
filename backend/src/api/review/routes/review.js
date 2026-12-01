@@ -1,0 +1,1 @@
+module.exports = { routes: [ { method: 'GET', path: '/reviews', handler: 'review.find', config: { auth: false } }, { method: 'GET', path: '/reviews/:id', handler: 'review.findOne', config: { auth: false } } ] };

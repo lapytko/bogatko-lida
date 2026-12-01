@@ -1,0 +1,1 @@
+module.exports = { routes: [ { method: 'GET', path: '/gallery-images', handler: 'gallery-image.find', config: { auth: false } }, { method: 'GET', path: '/gallery-images/:id', handler: 'gallery-image.findOne', config: { auth: false } } ] };

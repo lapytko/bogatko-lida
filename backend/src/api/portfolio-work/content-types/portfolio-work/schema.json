@@ -13,11 +13,6 @@
       "sortOrder": "asc"
     }
   },
-  "pluginOptions": {
-    "i18n": {
-      "localized": true
-    }
-  },
   "attributes": {
     "title": {
       "type": "string",
@@ -35,15 +30,19 @@
     "beforeImage": {
       "type": "media",
       "multiple": false,
-      "required": true,
-      "allowedTypes": ["images"],
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ],
       "description": "Before photo"
     },
     "afterImage": {
       "type": "media",
       "multiple": false,
-      "required": true,
-      "allowedTypes": ["images"],
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ],
       "description": "After photo"
     },
     "description": {

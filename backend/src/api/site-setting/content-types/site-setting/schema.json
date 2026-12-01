@@ -10,11 +10,6 @@
   "options": {
     "draftAndPublish": true
   },
-  "pluginOptions": {
-    "i18n": {
-      "localized": true
-    }
-  },
   "attributes": {
     "studioName": {
       "type": "string",
@@ -39,8 +34,10 @@
     "logo": {
       "type": "media",
       "multiple": false,
-      "required": true,
-      "allowedTypes": ["images"],
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ],
       "description": "Site logo"
     },
     "copyrightText": {

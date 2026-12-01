@@ -1,0 +1,11 @@
+const Database = require('better-sqlite3');
+const db = new Database('.tmp/data.db');
+console.log('=== UPLOAD tables ===');
+console.log(db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name LIKE '%upload%'").all());
+console.log('\n=== FILES tables ===');
+console.log(db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name LIKE '%file%'").all());
+console.log('\n=== MEDIA tables ===');
+console.log(db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name LIKE '%media%'").all());
+console.log('\n=== ALL TABLES ===');
+console.log(db.prepare("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name").all());
+db.close();

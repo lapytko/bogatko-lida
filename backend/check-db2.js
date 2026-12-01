@@ -1,0 +1,10 @@
+const Database = require('better-sqlite3');
+const db = new Database('.tmp/data.db');
+console.log('files count:', db.prepare('SELECT COUNT(*) as c FROM files').get());
+console.log('files_related_mph count:', db.prepare('SELECT COUNT(*) as c FROM files_related_mph').get());
+console.log('portfolio_works with beforeImage:');
+db.prepare('SELECT * FROM files_related_mph WHERE related_id IN (SELECT id FROM portfolio_works) AND field = "beforeImage" LIMIT 5').all().forEach(r => console.log(r));
+console.log('gallery_images with image:');
+db.prepare('SELECT * FROM files_related_mph WHERE related_id IN (SELECT id FROM gallery_images) AND field = "image" LIMIT 5').all().forEach(r => console.log(r));
+console.log('training_courses with image:');
+db.prepare('SELECT * FROM files_related_mph WHERE related_id IN (SELECT id FROM training_courses) AND field = "image" LIMIT 5').all().forEach(r => console.log(r));
